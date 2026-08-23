@@ -31,9 +31,9 @@ curl localhost:3000/blockchain
 
 Testerna skrevs före koden. Tre exempel ur historiken:
 
-1. Hash: test [FYLL-I] → implementation [FYLL-I]
-2. Mining/PoW: test [FYLL-I] → implementation [FYLL-I]
-3. Blockchain-klassen: test [FYLL-I] → implementation [FYLL-I]
+1. Hash: test [894184d](https://github.com/AnimaForge/coffee-ledger/commit/894184d) → implementation [8ccaa3e](https://github.com/AnimaForge/coffee-ledger/commit/8ccaa3e)
+2. Mining/PoW: test [5f3da21](https://github.com/AnimaForge/coffee-ledger/commit/5f3da21) → implementation [429acd9](https://github.com/AnimaForge/coffee-ledger/commit/429acd9)
+3. Blockchain-klassen: test [87a8048](https://github.com/AnimaForge/coffee-ledger/commit/87a8048) → implementation [7d02c8f](https://github.com/AnimaForge/coffee-ledger/commit/7d02c8f)
 
 ## Om koden
 
