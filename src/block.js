@@ -14,4 +14,13 @@ export class Block {
     const data = this.index + this.previousHash + this.timestamp + JSON.stringify(this.transactions) + this.nonce;
     return crypto.createHash("sha256").update(data).digest("hex");
   }
+
+  // höjer nonce tills hashen börjar med rätt antal nollor
+  mineBlock(difficulty) {
+    const target = "0".repeat(difficulty);
+    while (!this.hash.startsWith(target)) {
+      this.nonce++;
+      this.hash = this.calculateHash();
+    }
+  }
 }
